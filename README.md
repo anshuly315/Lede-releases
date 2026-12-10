@@ -65,11 +65,14 @@ open story on wide windows, never stretched.
 
 ## A closer look
 
+<p align="center"><img alt="Glass, four ways: Soft, Frosted, Crystal and Liquid" src="showcase/glass-styles.jpg" width="100%"></p>
 <p align="center"><img alt="On-device AI: a summary under every headline" src="showcase/f-summary.jpg" width="100%"></p>
+<p align="center"><img alt="Front page: today's news, one story at a time" src="showcase/f-frontpage.jpg" width="100%"></p>
+<p align="center"><img alt="Discover: stories on the topics you choose" src="showcase/f-discover.jpg" width="100%"></p>
 <p align="center"><img alt="Follow anything: 770 sources, ready to follow" src="showcase/f-addfeeds.jpg" width="100%"></p>
 <p align="center"><img alt="Read your way: the View menu previews every choice live" src="showcase/f-view.jpg" width="100%"></p>
 <p align="center"><img alt="E-ink: paper and ink, perfectly still" src="showcase/f-eink.jpg" width="100%"></p>
-<p align="center"><img alt="First run: tell it what you read about" src="showcase/f-firstrun.jpg" width="100%"></p>
+<p align="center"><img alt="Night: dark, or AMOLED black" src="showcase/f-night.jpg" width="100%"></p>
 
 <table>
 <tr>
