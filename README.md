@@ -113,6 +113,11 @@ server, or to BazQux or The Old Reader.
 **Does the AI need the internet?** No. After a one-time model download, summaries and questions run on
 your phone. Online providers are optional.
 
+## Feedback
+
+Found a bug or have an idea? [Open an issue](https://github.com/anshuly315/Lede-releases/issues). Lede's
+*Help & info → Report a bug* brings you here too.
+
 ## Starter feed
 
 [`feed/lede.xml`](feed/lede.xml) is the "Lede" feed every new install starts with (welcome and tips),
