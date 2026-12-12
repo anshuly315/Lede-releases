@@ -94,7 +94,7 @@ fixed colours or your own, and text stays readable on whatever it sits on.
 | **AI, on your terms** | On-device summaries (Short, Standard, Detailed) · Simple, Playful, Bullet points or Other side rewrites · your own AI actions · plain titles for clickbait · Learn a language at your level |
 | **Read your way** | Eight list layouts you pinch between · View menu with live preview · 21 reading fonts · natural on-device voices for Read aloud · motion and haptics tuned to each look |
 | **Follow anything** | Catalogue search including NewsBlur's 65,000 feeds · 25 countries · YouTube with Shorts · Reddit · podcasts with chapters and transcripts · newsletters by email · web pages with no RSS |
-| **Calm and private** | Feeds on your phone, or sync with FreshRSS, Miniflux, Tiny Tiny RSS, CommaFeed, BazQux or The Old Reader · backup to Drive, OneDrive, Dropbox or Nextcloud · Triage · filters · reading stats · widgets |
+| **Calm and private** | Feeds on your phone, or sync with FreshRSS, Miniflux, Tiny Tiny RSS, CommaFeed, BazQux or The Old Reader · backup to Nextcloud or any WebDAV server · Triage · filters · reading stats · widgets |
 
 ## Privacy
 
