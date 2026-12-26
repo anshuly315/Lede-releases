@@ -1,0 +1,18 @@
+{
+ "html_url": "https://github.com/anshuly315/Lede-releases/tree/builds",
+ "tag_name": "1.1.0.2146",
+ "name": "Lede Nightly 1.1.0.2146",
+ "draft": false,
+ "prerelease": false,
+ "created_at": "2026-12-26T13:51:39Z",
+ "published_at": "2026-12-26T13:51:39Z",
+ "body": "- Follow pages that have no feed: paste the address of a notices, exam or news page in Add feeds, and Lede makes a feed from it.\n- \"Tell me about new ones\", a switch while you follow such a page: an alert for each new notice.\n- Notices open laid out as notices, with the date, department and number on top; a notice that is a PDF shows its pages right there.\n- A PDF viewer: zoom, find a word, go to a page, read the words as text or listen to them.\n- PDFs typed in old Hindi fonts (Kruti Dev, DevLys) come out as real Hindi, for reading, listening and summaries.\n- More sites open: pages filled in by scripts, pages behind a button, and sites whose certificate came incomplete.\n- When a page won't open, Lede says why in plain words.\n- Fixed: similar stories went missing in tile layouts; recap and stats cards were hard to read in some colours; lists beside a story on tablets in Classic and E-ink.\n- The openings \"By style\" of Classic and Expressive grow out of the app's icon, and the Opening page plays all three.\n- One button at the end of Colour & style puts back a style's own look, with Undo.\n- The settings search opens the setting itself and marks it.\n- Feeds page options are chosen by picture, the three article bars start with their own buttons, and big previews fold away.\n- Communities show their own icons and their stories' pictures, as cards or rows.\n- Settings: descriptions are shorter and shown whole, and each AI action says in a line what it gives you.\n- TalkBack: more buttons have names, pickers say which one is chosen, and a row's name is read once.\n- Reddit works again without an account: subreddits come through Open RSS, and busy ones through a free Redlisten key of your own (Settings › Reddit).\n- App lock (Settings › Startup & alerts): Lede asks for the phone's fingerprint, face or PIN. Off unless you switch it on.\n- Backup password (Settings › Backup & move): backups can be encrypted with a password of your own.\n- Pause a feed or a whole folder: it is left out of refreshes until you switch it on again.\n- Podcasts: episodes that never arrived (shows whose episodes have no address of their own) come with the next refresh.\n- Safer: links that no app can open, stories that are gone and saving a picture offline no longer close Lede; a story can't open the browser by itself.\n- Accounts on a server: stars and read marks made offline are kept and sent later.\n- Alerts no longer name stories your filters put away.\n- Read later: a shared page is saved even when its little sheet is closed early.\n- Import: feeds in a folder inside a folder come in too; restoring a backup keeps the default folder's feeds in it.\n- Lighter at rest: the name on top no longer keeps the phone busy, and big libraries refresh faster.",
+ "assets": [
+  {
+   "name": "Lede-1.1.0.2146.apk",
+   "content_type": "application/vnd.android.package-archive",
+   "size": 38249683,
+   "browser_download_url": "https://raw.githubusercontent.com/anshuly315/Lede-releases/builds/Lede-1.1.0.2146.apk"
+  }
+ ]
+}
