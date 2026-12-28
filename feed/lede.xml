@@ -3,97 +3,192 @@
 <channel>
 <title>Lede</title>
 <link>https://github.com/anshuly315/Lede-releases</link>
-<description>News and tips from Lede, your own RSS reader for Android.</description>
+<description>A few short pages about Lede, the reader you are using. No news; remove it whenever you like.</description>
 <language>en</language>
 <image><url>https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/icon.png</url><title>Lede</title><link>https://github.com/anshuly315/Lede-releases</link></image>
 
 <item>
-<title>Welcome to Lede</title>
-<link>https://github.com/anshuly315/Lede-releases</link>
-<guid isPermaLink="false">lede-welcome-1</guid>
-<pubDate>Mon, 23 Nov 2026 18:00:00 +0530</pubDate>
-<description>Your own RSS reader: the news you choose, kept on your phone, with no account.</description>
-<enclosure url="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/welcome.png" type="image/png" length="0"/>
-<media:thumbnail url="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/welcome.png"/>
+<title>Welcome to Lede: what this feed is</title>
+<link>https://github.com/anshuly315/Lede-releases#welcome</link>
+<guid isPermaLink="false">lede-2-welcome</guid>
+<pubDate>Mon, 28 Dec 2026 17:00:00 +0530</pubDate>
+<description>A few short pages about Lede, put here so that you have something to open. Keep them or remove them.</description>
+<enclosure url="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/lede-welcome.jpg" type="image/jpeg" length="60517"/>
+<media:thumbnail url="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/lede-welcome.jpg"/>
 <content:encoded><![CDATA[
-<p><img src="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/welcome.png" alt="Welcome to Lede"></p>
-<p>Lede is a reader for the sites, blogs, YouTube channels and podcasts you choose. There is no account and no algorithm: your feeds and what you read stay on your phone.</p>
-<h3>Getting started</h3>
+<p><img src="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/lede-welcome.jpg" alt="Lede in two of its looks"></p>
+<p>This feed comes with Lede, so that the app is not empty on its first day. It holds nine short pages about what Lede can do, and no news. New pages come only when there is something new to tell.</p>
+<p><b>Don’t want it?</b> Hold <b>Lede</b> under its folder on the Feeds page and choose <b>Unfollow</b>. Nothing else depends on it.</p>
+<h3>To begin</h3>
 <ul>
-<li>Tap <b>+</b> on the Feeds page to add a feed. Paste a site's address, or pick from the catalogue.</li>
-<li>Swipe an article to star it or mark it read; pull at the end of an article to go to the next one.</li>
-<li>Open <b>Settings</b> and use the search at the top to find any setting.</li>
-</ul>
-<p>This feed is Lede's own: you can keep it for tips and news, or delete it once you have added your own.</p>
-]]></content:encoded>
-</item>
-
-<item>
-<title>Start with good feeds</title>
-<link>https://github.com/anshuly315/Lede-releases</link>
-<guid isPermaLink="false">lede-catalogue-1</guid>
-<pubDate>Mon, 23 Nov 2026 17:50:00 +0530</pubDate>
-<description>About 150 hand-picked feeds to add in a tap, or paste any site, YouTube channel or podcast.</description>
-<enclosure url="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/catalogue.png" type="image/png" length="0"/>
-<media:thumbnail url="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/catalogue.png"/>
-<content:encoded><![CDATA[
-<p><img src="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/catalogue.png" alt="The feed catalogue"></p>
-<p>The catalogue holds about 150 feeds chosen by hand, in sections such as Science, Medicine &amp; Psychiatry, Technology, World news and Books. Each one is checked every month, and feeds that have gone away are removed.</p>
-<p>You are not limited to it. Paste the address of almost any site and Lede finds its feed. It also understands Substack, Medium, Mastodon and Bluesky profiles, YouTube channels and Apple Podcasts links.</p>
-]]></content:encoded>
-</item>
-
-<item>
-<title>Private AI summaries</title>
-<link>https://github.com/anshuly315/Lede-releases</link>
-<guid isPermaLink="false">lede-ai-1</guid>
-<pubDate>Mon, 23 Nov 2026 17:40:00 +0530</pubDate>
-<description>The AI reads the article on your phone and shows where every point came from.</description>
-<enclosure url="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/summaries.png" type="image/png" length="0"/>
-<media:thumbnail url="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/summaries.png"/>
-<content:encoded><![CDATA[
-<p><img src="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/summaries.png" alt="AI summaries"></p>
-<p>Tap the sparkle button in an article for a summary. Lede's AI runs on your phone, so the article never leaves it, and each point is linked to the part of the article it came from.</p>
-<ul>
-<li>Ask follow-up questions, or use one of the AI actions.</li>
-<li>Choose the summary language in <b>Settings → AI</b>.</li>
-<li>If you prefer, add your own key for an online AI provider. Lede finds the models for you.</li>
+<li>Tap <b>+</b> at the top of the Feeds page and follow a few topics, or paste the address of a site you like.</li>
+<li>Tap a folder’s name for its stories, and its arrow for its feeds.</li>
+<li>At the end of a story, pull up for the next one.</li>
+<li><b>Hold</b> almost anything to find more: a story, a folder, a word with a dotted outline in Settings.</li>
 </ul>
 ]]></content:encoded>
 </item>
 
 <item>
-<title>Listen, translate, learn</title>
-<link>https://github.com/anshuly315/Lede-releases</link>
-<guid isPermaLink="false">lede-listen-1</guid>
-<pubDate>Mon, 23 Nov 2026 17:30:00 +0530</pubDate>
-<description>Read aloud in many voices, translate any article, and learn a language from the news you read.</description>
-<enclosure url="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/listen.png" type="image/png" length="0"/>
-<media:thumbnail url="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/listen.png"/>
+<title>Find something to follow</title>
+<link>https://github.com/anshuly315/Lede-releases#follow</link>
+<guid isPermaLink="false">lede-2-follow</guid>
+<pubDate>Mon, 28 Dec 2026 16:50:00 +0530</pubDate>
+<description>Topics, papers from 223 countries, YouTube, podcasts, newsletters, or the address of almost any site.</description>
+<enclosure url="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/lede-follow.jpg" type="image/jpeg" length="87604"/>
+<media:thumbnail url="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/lede-follow.jpg"/>
 <content:encoded><![CDATA[
-<p><img src="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/listen.png" alt="Listen, translate, learn"></p>
-<p><b>Read aloud</b> reads any article in the voice you pick, and can stop on its own after a set time.</p>
-<p><b>Translate</b> turns an article into your language, paragraph by paragraph.</p>
-<p><b>Learn a language</b> (in the article menu) shows an article with numbered paragraphs. Tap a word to hear it and see what it means, and save it to your <b>Saved words</b> to practise later.</p>
+<p><img src="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/lede-follow.jpg" alt="Add Feed, with topics and places"></p>
+<p>The <b>+</b> on the Feeds page opens Add Feed. There are several ways in:</p>
+<ul>
+<li><b>Paste an address.</b> Lede looks for the site’s feed by itself. A YouTube channel, a Substack, a subreddit or an Apple Podcasts link works too.</li>
+<li><b>Explore topics.</b> About 760 sources, sorted by hand into 37 topics.</li>
+<li><b>Places.</b> Papers, government offices and universities of 223 countries, by country and language.</li>
+<li><b>Describe</b> what you want to read, in your own words, and pick from what it finds.</li>
+</ul>
+<p>A new podcast brings its newest 20 episodes; the end of its list has the older ones. You can choose the number in <b>Settings › Refresh &amp; accounts</b>.</p>
+<p>Coming from another reader? <b>Import from OPML</b>, at the top of the same page, brings your feeds and folders.</p>
 ]]></content:encoded>
 </item>
 
 <item>
-<title>Make it yours</title>
-<link>https://github.com/anshuly315/Lede-releases</link>
-<guid isPermaLink="false">lede-look-1</guid>
-<pubDate>Mon, 23 Nov 2026 17:20:00 +0530</pubDate>
-<description>Glass, colours, fonts and a bottom bar you can shape the way you like.</description>
-<enclosure url="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/look.png" type="image/png" length="0"/>
-<media:thumbnail url="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/look.png"/>
+<title>The gist, before you read</title>
+<link>https://github.com/anshuly315/Lede-releases#gist</link>
+<guid isPermaLink="false">lede-2-gist</guid>
+<pubDate>Mon, 28 Dec 2026 16:40:00 +0530</pubDate>
+<description>A summary under the headline, written on your phone. It works offline once the AI model is there.</description>
+<enclosure url="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/lede-gist.jpg" type="image/jpeg" length="85171"/>
+<media:thumbnail url="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/lede-gist.jpg"/>
 <content:encoded><![CDATA[
-<p><img src="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/look.png" alt="Glass and the bottom bar"></p>
-<p>Open <b>Settings → Color and style</b> to change the colours, the fonts and how the lists look.</p>
+<p><img src="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/lede-gist.jpg" alt="The gist of a story, and where its sources differ"></p>
+<p>Tap the <b>✦</b> under a story and a summary appears below the headline: the gist first, then the points. You can listen to it, share it, or ask a question about the story.</p>
+<h3>First, choose an AI</h3>
+<p>Nothing is switched on for you. In <b>Settings › AI model</b> there are two ways:</p>
 <ul>
-<li><b>Glass</b> gives the bars and buttons a see-through look. Pick Soft, Frosted, Crystal or Liquid, then fine-tune it.</li>
-<li>With <b>Sliding tabs</b> on, the bottom bar's highlight glides between tabs. You can also drag it with a finger.</li>
-<li>The <b>Bottom bar</b> page sets its style, thickness and spacing, with a live preview.</li>
+<li><b>On your phone.</b> Download the model once, best on Wi-Fi, for it is large. After that no internet is needed, and what you read stays on the phone.</li>
+<li><b>Online.</b> Use your own key for Gemini, ChatGPT, Claude or a similar service. The text of the story then goes to the company you picked, and Lede shows a notice while this is on.</li>
 </ul>
+<p>An AI can be wrong. The story itself is always right below the summary.</p>
+]]></content:encoded>
+</item>
+
+<item>
+<title>Your day on one page</title>
+<link>https://github.com/anshuly315/Lede-releases#frontpage</link>
+<guid isPermaLink="false">lede-2-frontpage</guid>
+<pubDate>Mon, 28 Dec 2026 16:30:00 +0530</pubDate>
+<description>The Front page gathers one story from many sites. Discover brings in what your feeds don’t have.</description>
+<enclosure url="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/lede-frontpage.jpg" type="image/jpeg" length="84315"/>
+<media:thumbnail url="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/lede-frontpage.jpg"/>
+<content:encoded><![CDATA[
+<p><img src="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/lede-frontpage.jpg" alt="The Front page and Discover"></p>
+<p><b>Front page.</b> Swipe up past the end of your feeds. Reports of the same event stand together, with who wrote what and when. With an AI set up, <i>Where sources differ</i> lays them side by side.</p>
+<p><b>Discover.</b> Drag left past the last tab. It brings stories from the web on topics you choose, under a picture of the day. Hold a story to follow its site.</p>
+<p>In the E-ink look both are buttons at the top of the Feeds page, because nothing slides there.</p>
+]]></content:encoded>
+</item>
+
+<item>
+<title>Empty a full list, card by card</title>
+<link>https://github.com/anshuly315/Lede-releases#triage</link>
+<guid isPermaLink="false">lede-2-triage</guid>
+<pubDate>Mon, 28 Dec 2026 16:20:00 +0530</pubDate>
+<description>Triage shows your unread stories one at a time: one way for read, the other to keep.</description>
+<enclosure url="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/lede-triage.jpg" type="image/jpeg" length="42577"/>
+<media:thumbnail url="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/lede-triage.jpg"/>
+<content:encoded><![CDATA[
+<p><img src="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/lede-triage.jpg" alt="A story as a card in Triage"></p>
+<p>Some days there are hundreds of unread stories. <b>Triage</b> deals them out like cards:</p>
+<ul>
+<li>swipe right to mark a story read,</li>
+<li>swipe left to give it a star,</li>
+<li>swipe up to open it.</li>
+</ul>
+<p>Made a mistake? <b>Undo</b> brings the card back. If the AI is on your phone, hold a card for a short summary of it.</p>
+<p>To open it, tap the <b>✦</b> at the top of a list of unread stories, then <b>Triage</b>.</p>
+]]></content:encoded>
+</item>
+
+<item>
+<title>Listen, translate, learn a language</title>
+<link>https://github.com/anshuly315/Lede-releases#listen</link>
+<guid isPermaLink="false">lede-2-listen</guid>
+<pubDate>Mon, 28 Dec 2026 16:10:00 +0530</pubDate>
+<description>Any story read aloud, any story in your language, and new words from the news.</description>
+<enclosure url="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/lede-listen.jpg" type="image/jpeg" length="69627"/>
+<media:thumbnail url="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/lede-listen.jpg"/>
+<content:encoded><![CDATA[
+<p><img src="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/lede-listen.jpg" alt="Reading aloud, and Lede in Hindi"></p>
+<p><b>Listen.</b> The headphones under a story read it to you, and go on while you do something else. Choose a voice and its speed in <b>Settings › Read aloud</b>; there is a sleep timer too.</p>
+<p><b>Translate.</b> The translate button at the top of a story turns it into your language.</p>
+<p><b>Learn a language.</b> In a story’s <b>⋮</b> menu: the story in the language you are learning, with the English under each paragraph. Tap a word for its meaning, and keep it in <b>Saved words</b>.</p>
+<p>Translating and learning need an AI model; listening does not.</p>
+<p>Lede itself speaks 24 languages. It follows your phone, or choose one in <b>Settings › Languages</b>.</p>
+]]></content:encoded>
+</item>
+
+<item>
+<title>Make it look your way</title>
+<link>https://github.com/anshuly315/Lede-releases#look</link>
+<guid isPermaLink="false">lede-2-look</guid>
+<pubDate>Mon, 28 Dec 2026 16:00:00 +0530</pubDate>
+<description>Three looks, light and dark, and a View menu for the size, the spacing and the pictures.</description>
+<enclosure url="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/lede-look.jpg" type="image/jpeg" length="74360"/>
+<media:thumbnail url="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/lede-look.jpg"/>
+<content:encoded><![CDATA[
+<p><img src="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/lede-look.jpg" alt="E-ink, the Colour and style page, and Classic at night"></p>
+<p><b>Settings › Colour &amp; style</b> has three looks, and each is its own thing:</p>
+<ul>
+<li><b>Classic</b>: calm, with thin lines and few colours.</li>
+<li><b>Expressive</b>: rounder, with cards and lively movement.</li>
+<li><b>E-ink</b>: black on paper, and nothing moves.</li>
+</ul>
+<p>Light or dark follows your phone, or your own choice, and there is a true black for AMOLED screens. Colours and glass bars are on the same page.</p>
+<p>For the text itself, open a list’s <b>⋮</b> menu and choose <b>View</b>: font, size, spacing, margins and pictures, for one folder or for all of them, with a sample that changes as you do.</p>
+<p>Tried too much? A button at the end of Colour &amp; style puts the look back as it was when new.</p>
+]]></content:encoded>
+</item>
+
+<item>
+<title>Pages that have no feed</title>
+<link>https://github.com/anshuly315/Lede-releases#notices</link>
+<guid isPermaLink="false">lede-2-notices</guid>
+<pubDate>Mon, 28 Dec 2026 15:50:00 +0530</pubDate>
+<description>Notice boards, exam results, a school’s news page: Lede can watch those too.</description>
+<enclosure url="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/lede-notices.jpg" type="image/jpeg" length="66113"/>
+<media:thumbnail url="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/lede-notices.jpg"/>
+<content:encoded><![CDATA[
+<p><img src="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/lede-notices.jpg" alt="A notice board turned into a feed"></p>
+<p>Many offices, schools and hospitals put their news on a page that no reader can follow. Lede can make a feed from it:</p>
+<ul>
+<li>Tap <b>+</b> and paste the address of the page with the list of notices.</li>
+<li>Lede shows what it found. Tap <b>Follow this page</b>.</li>
+<li>Turn on <b>Tell me about new ones</b> if you want an alert for each new notice.</li>
+</ul>
+<p>A notice that is a PDF opens right in the app: zoom, find a word, or listen to it.</p>
+<p>Some sites need up to two minutes to answer, and some don’t let any reader in. Lede tells you which it was.</p>
+]]></content:encoded>
+</item>
+
+<item>
+<title>Your news stays yours</title>
+<link>https://github.com/anshuly315/Lede-releases#yours</link>
+<guid isPermaLink="false">lede-2-yours</guid>
+<pubDate>Mon, 28 Dec 2026 15:40:00 +0530</pubDate>
+<description>No account, no ads, no tracking. What stays on your phone, what doesn’t, and how to keep a copy.</description>
+<enclosure url="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/lede-yours.jpg" type="image/jpeg" length="70845"/>
+<media:thumbnail url="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/lede-yours.jpg"/>
+<content:encoded><![CDATA[
+<p><img src="https://raw.githubusercontent.com/anshuly315/Lede-releases/main/feed/lede-yours.jpg" alt="Help &amp; info, and Settings"></p>
+<p>Lede has no account, no ads and no analytics. Your feeds, your stars and what you have read are kept on your phone.</p>
+<p>To bring you the news, Lede of course has to ask the sites you follow, and it looks on GitHub for a new version of itself. Online AI and syncing happen only if you set them up.</p>
+<h3>Worth doing once</h3>
+<ul>
+<li><b>Settings › Backup &amp; move</b>: a copy of your feeds and settings, by itself if you like, with a password if you want one.</li>
+<li><b>Settings › Startup &amp; alerts</b>: ask for your fingerprint, face or PIN when Lede opens.</li>
+<li><b>Settings › Refresh &amp; accounts</b>: how often Lede looks for news, and your own server, such as FreshRSS or Miniflux.</li>
+</ul>
+<p>Can’t find something? The search at the top of Settings opens the right spot. <b>Help &amp; info</b> has the tour, <b>Everything Lede does</b>, and a place to report a problem.</p>
 ]]></content:encoded>
 </item>
 
