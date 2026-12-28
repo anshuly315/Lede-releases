@@ -7,7 +7,9 @@
 
 <br><br>
 
-<img alt="Coming soon to Android" src="showcase/coming-soon.svg" height="56">
+<a href="https://github.com/anshuly315/Lede-releases/releases/latest"><img alt="Download Lede 2.0 for Android" src="showcase/download.svg" height="56"></a>
+<br>
+<sub>Android 10 or newer · 64-bit ARM · free, no account, no ads</sub>
 
 <br><br>
 
@@ -22,7 +24,7 @@ you can tap. The AI runs on your phone, or, only if you turn it on, with a provi
 *Lede (pronounced "leed") is the newsroom word for the opening line of a story, the one that tells you
 what matters.*
 
-<p align="center"><img alt="Lede's four looks: Classic, Dark, Expressive and E-ink" src="showcase/looks.jpg" width="100%"></p>
+<p align="center"><img alt="Lede in Classic, Expressive, E-ink, and Classic at night" src="showcase/looks.jpg" width="100%"></p>
 
 ## Why Lede
 
@@ -46,13 +48,13 @@ Ask about one story, this week or all your feeds. Answers cite the articles they
 </tr>
 <tr>
 <td valign="top">
-<b>Four looks, each its own</b><br>
+<b>Three looks, each its own</b><br>
 <i>Expressive</i> (springy, rounded), <i>Classic</i> (calm, flat), <i>E-ink</i> (paper, ink, still)
 and frosted <i>Glass</i> bars, in light, dark or AMOLED black.
 </td>
 <td valign="top">
 <b>Follow anything</b><br>
-About 770 hand-sorted sources in 37 topics, plus YouTube, Reddit, podcasts, newsletters, Mastodon,
+About 760 hand-sorted sources in 37 topics, papers and offices of 223 countries, YouTube, Reddit, podcasts, newsletters, Mastodon,
 Bluesky, Telegram and pages with no RSS at all.
 </td>
 <td valign="top">
@@ -65,26 +67,19 @@ open story on wide windows, never stretched.
 
 ## A closer look
 
-<p align="center"><img alt="Glass, four ways: Soft, Frosted, Crystal and Liquid" src="showcase/glass-styles.jpg" width="100%"></p>
-<p align="center"><img alt="On-device AI: a summary under every headline" src="showcase/f-summary.jpg" width="100%"></p>
-<p align="center"><img alt="Front page: today's news, one story at a time" src="showcase/f-frontpage.jpg" width="100%"></p>
-<p align="center"><img alt="Discover: stories on the topics you choose" src="showcase/f-discover.jpg" width="100%"></p>
-<p align="center"><img alt="Follow anything: 770 sources, ready to follow" src="showcase/f-addfeeds.jpg" width="100%"></p>
-<p align="center"><img alt="Read your way: the View menu previews every choice live" src="showcase/f-view.jpg" width="100%"></p>
+<p align="center"><img alt="AI on your phone: the gist, before you read" src="showcase/f-summary.jpg" width="100%"></p>
+<p align="center"><img alt="Front page: the same story from different sites, side by side" src="showcase/f-frontpage.jpg" width="100%"></p>
+<p align="center"><img alt="Discover and Triage" src="showcase/f-discover.jpg" width="100%"></p>
+<p align="center"><img alt="Follow anything: papers and offices of 223 countries" src="showcase/f-addfeeds.jpg" width="100%"></p>
+<p align="center"><img alt="Lede in 24 languages" src="showcase/f-languages.jpg" width="100%"></p>
+<p align="center"><img alt="Read your way: the View menu with its live sample" src="showcase/f-view.jpg" width="100%"></p>
 <p align="center"><img alt="E-ink: paper and ink, perfectly still" src="showcase/f-eink.jpg" width="100%"></p>
 <p align="center"><img alt="Night: dark, or AMOLED black" src="showcase/f-night.jpg" width="100%"></p>
+<p align="center"><img alt="Settings with a search" src="showcase/f-settings.jpg" width="100%"></p>
 
-<table>
-<tr>
-<td width="40%" valign="middle" align="center"><img alt="One phone, light at the top and dark below" src="showcase/split-feeds.jpg" width="100%"></td>
-<td width="60%" valign="middle">
-<h3>Day and night, done properly</h3>
-Light, Dark or AMOLED black, following your phone or set by hand. By day, <i>Warm</i> and <i>Gray</i>
+**Day and night, done properly.** Light, Dark or AMOLED black, following your phone or set by hand. By day, *Warm* and *Gray*
 tint the whole app for easier reading. Pick the Lede colour, a blend from your wallpaper, one of ten
 fixed colours or your own, and text stays readable on whatever it sits on.
-</td>
-</tr>
-</table>
 
 ## What's inside
 
@@ -93,8 +88,9 @@ fixed colours or your own, and text stays readable on whatever it sits on.
 | **Make sense of the news** | Front page of today's stories grouped by story · Trending · Discover with topics and Google News sections · *Where sources differ* · Ask AI with cited sources |
 | **AI, on your terms** | On-device summaries (Short, Standard, Detailed) · Simple, Playful, Bullet points or Other side rewrites · your own AI actions · plain titles for clickbait · Learn a language at your level |
 | **Read your way** | Eight list layouts you pinch between · View menu with live preview · 21 reading fonts · natural on-device voices for Read aloud · motion and haptics tuned to each look |
-| **Follow anything** | Catalogue search including NewsBlur's 65,000 feeds · 25 countries · YouTube with Shorts · Reddit · podcasts with chapters and transcripts · newsletters by email · web pages with no RSS |
-| **Calm and private** | Feeds on your phone, or sync with FreshRSS, Miniflux, Tiny Tiny RSS, CommaFeed, BazQux or The Old Reader · backup to Nextcloud or any WebDAV server · Triage · filters · reading stats · widgets |
+| **Follow anything** | Catalogue search including NewsBlur's 65,000 feeds · papers, offices and universities of 223 countries · YouTube with Shorts · Reddit · podcasts with chapters and transcripts, starting with their newest episodes · newsletters by email · web pages with no RSS, such as notice boards |
+| **In your language** | Lede itself in 24 languages, among them Hindi, Bengali, Tamil, Telugu, Marathi, Gujarati, Punjabi, Spanish, German, French, Russian, Chinese and Japanese |
+| **Calm and private** | Feeds on your phone, or sync with FreshRSS, Miniflux, Tiny Tiny RSS, CommaFeed, BazQux or The Old Reader · backup to Nextcloud or any WebDAV server, with a password if you like · app lock · Triage · filters · reading stats · widgets |
 
 ## Privacy
 
@@ -105,10 +101,13 @@ fixed colours or your own, and text stays readable on whatever it sits on.
 
 ## FAQ
 
-**When can I get it?** Soon. Click **Watch → Custom → Releases** at the top of this page to be told
-when the first public release is out.
+**How do I install it?** Open the [newest release](https://github.com/anshuly315/Lede-releases/releases/latest) on your
+phone, download the APK and open it. Android asks once whether your browser may install apps. Lede then finds its later versions
+itself: a card on the Feeds page, or *Settings → Help & info → Check*.
 
-**What does it need?** Android 8.0 or newer on a 64-bit ARM phone. On-device AI works best on recent phones.
+**What does it need?** Android 10 or newer on a 64-bit ARM phone. On-device AI works best on recent phones.
+
+**Is it on Google Play?** Not yet.
 
 **Can I bring my feeds?** Yes: import an OPML file, or sign in to your own FreshRSS, Miniflux or other
 server, or to BazQux or The Old Reader.
@@ -132,4 +131,4 @@ Lede grew out of [Brief You](https://github.com/Humorist2601/BriefYou), itself a
 [Read You](https://github.com/ReadYouApp/ReadYou) by Ashinch and contributors, and is licensed under the
 GNU GPL 3.0. Thanks to them and to the many open-source projects Lede learnt from.
 
-<sub>Screenshots from a phone running Lede. Article text and pictures from feeds are blurred.</sub>
+<sub>Screenshots of Lede 2.0 on a phone. Article text and pictures from feeds are blurred; the stories in the tour are made up.</sub>

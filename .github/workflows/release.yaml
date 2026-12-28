@@ -1,0 +1,57 @@
+name: "Release"
+
+# Lede (owner, 28 Dec 2026: "only this last version is visible on the GitHub site"). Runs when a tag like v2.0 is pushed.
+# The build itself is made, tested and signed on the owner's computer (tools/publish.sh) and put into the "builds"
+# branch of Lede-releases (tools/upload.sh). This takes that very file, checks it against its SHA-256, makes the release
+# of it, and then removes every other release with its tag, and the runs of earlier workflows. Branches and commits are
+# never touched. The same file is in Lede and in Lede-releases.
+on:
+    push:
+        tags: ["v*"]
+
+permissions:
+    contents: write # releases and their tags
+    actions: write # old runs
+
+jobs:
+    release:
+        runs-on: ubuntu-latest
+        env:
+            GH_TOKEN: ${{ github.token }}
+            REPO: ${{ github.repository }}
+            TAG: ${{ github.ref_name }}
+            BUILD: https://raw.githubusercontent.com/anshuly315/Lede-releases/builds
+        steps:
+            - name: Fetch the build
+              run: |
+                  # GitHub keeps serving the last release.json for some minutes after an upload.
+                  for i in $(seq 30); do
+                      curl -fsSL "$BUILD/release.json?$i" -o release.json || true
+                      [ "$(jq -r .name release.json)" = "Lede ${TAG#v}" ] && break
+                      echo "waiting for Lede ${TAG#v}"; sleep 20
+                  done
+                  [ "$(jq -r .name release.json)" = "Lede ${TAG#v}" ]
+                  file=$(jq -r '.assets[0].name' release.json)
+                  curl -fsSL "$BUILD/$file" -o "$file"
+                  echo "$(jq -r .sha256 release.json)  $file" | sha256sum -c -
+                  jq -r .body release.json > notes.md
+                  printf '\nAndroid 10 or newer, 64-bit ARM. SHA-256 of `%s`: `%s`\n' "$file" "$(jq -r .sha256 release.json)" >> notes.md
+                  echo "FILE=$file" >> "$GITHUB_ENV"
+            - name: Make the release
+              run: |
+                  gh release view "$TAG" --repo "$REPO" >/dev/null 2>&1 && gh release delete "$TAG" --repo "$REPO" --yes
+                  gh release create "$TAG" "$FILE" --repo "$REPO" --title "Lede ${TAG#v}" --notes-file notes.md --latest --verify-tag
+            - name: Remove every other release and its tag
+              run: |
+                  gh api "repos/$REPO/releases?per_page=100" --paginate -q '.[] | [.id, .tag_name] | @tsv' | while IFS=$'\t' read -r id tag; do
+                      [ "$tag" = "$TAG" ] && continue
+                      echo "removing $tag"; gh api -X DELETE "repos/$REPO/releases/$id"
+                  done
+                  gh api "repos/$REPO/git/matching-refs/tags" --paginate -q '.[].ref' | sed 's#^refs/tags/##' | while read -r tag; do
+                      [ "$tag" = "$TAG" ] || gh api -X DELETE "repos/$REPO/git/refs/tags/$tag"
+                  done
+            - name: Remove old runs
+              run: |
+                  gh api "repos/$REPO/actions/runs?per_page=100" --paginate -q '.workflow_runs[] | select(.status=="completed") | .id' | while read -r id; do
+                      [ "$id" = "$GITHUB_RUN_ID" ] || gh api -X DELETE "repos/$REPO/actions/runs/$id" >/dev/null || echo "kept run $id"
+                  done
